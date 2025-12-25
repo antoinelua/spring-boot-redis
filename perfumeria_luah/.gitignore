@@ -1,0 +1,30 @@
+# --- Compilación y Binarios ---
+target/
+*.jar
+*.war
+*.ear
+/nbbuild/
+/dist/
+build/
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# --- VS Code ---
+.vscode/
+.factorypath
+
+# --- Maven Wrapper ---
+# .mvn/wrapper/maven-wrapper.jar
+
+# --- Archivos del Sistema ---
+.DS_Store
+Thumbs.db
+*.log
+
+# --- Archivos de ayuda de Spring ---
+HELP.md
