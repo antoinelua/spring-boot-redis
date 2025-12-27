@@ -1,4 +1,4 @@
-package com.perfumeria.luah.domain.exception;
+package com.perfumeria.luah.exception;
 
 public class PerfumeNotFoundException extends RuntimeException {
     public PerfumeNotFoundException(Long id) {

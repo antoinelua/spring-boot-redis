@@ -1,4 +1,4 @@
-package com.perfumeria.luah.infrastructure.input.controller.dto;
+package com.perfumeria.luah.dto;
 
 import lombok.Builder;
 import lombok.Data;

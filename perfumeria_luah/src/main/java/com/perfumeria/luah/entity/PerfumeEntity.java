@@ -1,4 +1,4 @@
-package com.perfumeria.luah.infrastructure.output.persistence;
+package com.perfumeria.luah.entity;
 
 import jakarta.persistence.*;
 import lombok.Data;

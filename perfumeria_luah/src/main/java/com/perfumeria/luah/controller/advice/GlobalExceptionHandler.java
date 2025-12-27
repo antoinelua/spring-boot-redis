@@ -1,8 +1,9 @@
-package com.perfumeria.luah.infrastructure.input.controller.advice;
+package com.perfumeria.luah.controller.advice;
 
 
-import com.perfumeria.luah.domain.exception.PerfumeNotFoundException;
-import com.perfumeria.luah.infrastructure.input.controller.dto.ErrorResponse;
+import com.perfumeria.luah.dto.ErrorResponse;
+import com.perfumeria.luah.exception.PerfumeNotFoundException;
+
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.FieldError;
